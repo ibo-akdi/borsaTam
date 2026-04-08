@@ -1,0 +1,119 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Hero Section */
+.dashboard-hero {
+  padding: 8px 0 4px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--text-primary), var(--text-accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-icon {
+  color: var(--indigo);
+  -webkit-text-fill-color: initial;
+}
+
+.hero-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-left: 40px;
+}
+
+/* Section */
+.dashboard-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Scanner table */
+.ticker-name {
+  font-weight: 700;
+  color: var(--text-accent);
+  font-size: 0.9rem;
+}
+
+.scanner-row {
+  cursor: pointer;
+}
+
+.scanner-row:hover td {
+  background: rgba(99, 102, 241, 0.05);
+}
+
+/* Top movers */
+.movers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.mover-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mover-card .section-title {
+  font-size: 0.85rem;
+}
+
+.mover-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-fast);
+}
+
+.mover-item:hover {
+  border-color: var(--border-active);
+  background: var(--bg-glass-hover);
+}
+
+.mover-ticker {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.mover-price {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.mover-change {
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+@media screen and (max-width: 1200px) {
+  .movers-grid {
+    grid-template-columns: 1fr;
+  }
+}

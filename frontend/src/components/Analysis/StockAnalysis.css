@@ -1,0 +1,200 @@
+.stock-analysis {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Top Bar */
+.analysis-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.ticker-big {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ticker-select {
+  min-width: 140px;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 8px 16px;
+}
+
+.analysis-price {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.ticker-price-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.analysis-score-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.score-number {
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Indicator Card */
+.indicator-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ind-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ind-icon {
+  color: var(--indigo);
+}
+
+.ind-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.ind-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.ind-sub {
+  display: flex;
+  gap: 12px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* RSI Bar */
+.rsi-bar {
+  position: relative;
+  height: 6px;
+  background: linear-gradient(90deg, var(--green), var(--yellow), var(--red));
+  border-radius: 3px;
+  margin-top: 4px;
+  opacity: 0.6;
+}
+
+.rsi-fill {
+  position: absolute;
+  top: -4px;
+  width: 10px;
+  height: 14px;
+  background: white;
+  border-radius: 2px;
+  transform: translateX(-50%);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+.rsi-zone {
+  position: absolute;
+  top: 0;
+  height: 100%;
+}
+
+/* BB Levels */
+.bb-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.bb-level {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Trend */
+.trend-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+/* MA Items */
+.ma-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+/* S/R */
+.sr-level {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.sr-level.resistance {
+  background: var(--red-bg);
+  border-left: 3px solid var(--red);
+}
+
+.sr-level.support {
+  background: var(--green-bg);
+  border-left: 3px solid var(--green);
+}
+
+.sr-current {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--indigo-bg);
+  border-left: 3px solid var(--indigo);
+  font-size: 0.85rem;
+  margin: 6px 0;
+}
+
+/* Fibonacci */
+.fib-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.fib-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  font-size: 0.85rem;
+}
+
+.fib-level {
+  font-size: 0.65rem;
+}

@@ -1,0 +1,46 @@
+.technical-chart-wrapper {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.chart-container {
+  width: 100%;
+  min-height: 420px;
+}
+
+.chart-controls {
+  display: flex;
+  gap: 16px;
+  padding: 8px 4px;
+  margin-bottom: 8px;
+}
+
+.chart-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+.chart-toggle input {
+  display: none;
+}
+
+.toggle-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transition: background var(--transition-fast);
+}
+
+.chart-loader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
